@@ -104,4 +104,21 @@ Python, Relate (`relate-db`), Cypher, `ast`, `git`, `argparse`, `mermaid`.
 
 ## Video
 
-Add the 1–2 minute video link here. The script is in `DEMO.md`.
+Add the 1–2 minute video link here.
+
+Before you record, open PowerShell in the project folder:
+
+```powershell
+cd "C:\Users\hp\Desktop\hachathon neon"
+```
+
+Then run these commands, one at a time:
+
+```powershell
+python -m repo_memory stats
+python -m repo_memory context app/pricing.py
+python -m repo_memory impact app/cart.py
+python -m repo_memory search "cart total"
+python -m repo_memory risks
+relate --database demo/memory.rl "MATCH (f:File)<-[:IMPORTS]-(d:File) RETURN f.path AS module, count(d) AS importers ORDER BY importers DESC"
+```
