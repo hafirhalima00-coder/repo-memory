@@ -24,6 +24,14 @@ CONTEXT  app/pricing.py
   2026-11-07      Move price rules out of the cart into pricing
 ```
 
+## Screenshots
+
+![context app/pricing.py](docs/screenshot-context.png)
+
+![impact app/cart.py](docs/screenshot-impact.png)
+
+![risks](docs/screenshot-risks.png)
+
 ## Use case
 
 A coding agent opens one file and knows one file. It does not know that

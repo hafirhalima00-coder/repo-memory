@@ -166,5 +166,7 @@ AST, git, CLI, coding agents, MCP
 
 **Video:** add the 1–2 minute demo link.
 
-**Project media:** add 2–3 screenshots of the terminal (3:2 ratio). Suggested
-shots: `context app/pricing.py`, `impact app/cart.py`, and `risks`.
+**Project media:** the five screenshots are in `docs/`, 1800x1200 (3:2):
+`screenshot-context.png`, `screenshot-impact.png`, `screenshot-risks.png`,
+`screenshot-search.png`, `screenshot-stats.png`. Upload the first three at least.
+They come from real command output, rendered by `tools/make_screenshots.py`.
