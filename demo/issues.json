@@ -1,0 +1,48 @@
+{
+  "repo": "demo/sample_repo",
+  "note": "Recorded issues for the demo shop service. Body text names the files, which links each issue to its modules.",
+  "issues": [
+    {
+      "id": 41,
+      "title": "Cart total is wrong when two coupons are applied",
+      "state": "closed",
+      "labels": ["bug", "pricing"],
+      "body": "Steps: add two mugs, set WELCOME10 and SAVE5, open the summary. tax() in app/pricing.py takes the discount of the last coupon only, so the total is too high. Reproduced in tests/test_cart.py.",
+      "url": "https://example.com/issues/41",
+      "fixed_in": "c1a7f0e9b2d4a6c8e0f1a3b5c7d9e1f3a5b7c9d1"
+    },
+    {
+      "id": 38,
+      "title": "The same SKU creates two cart lines",
+      "state": "closed",
+      "labels": ["bug", "cart"],
+      "body": "POST /cart/items twice with MUG-1 shows two lines. add_product in app/cart.py appends instead of merging. The API uses cart.summary, so the count is wrong too.",
+      "url": "https://example.com/issues/38",
+      "fixed_in": "5f4e3d2c1b0a99887766554433221100ffeeddcc"
+    },
+    {
+      "id": 44,
+      "title": "Checkout accepts a zero total",
+      "state": "open",
+      "labels": ["bug", "payments"],
+      "body": "A cart of only FREESHIP items reaches payments.capture with a total of 0 and gets a charge reference. Reject it in app/payments.py, and return 422 from app/api.py.",
+      "url": "https://example.com/issues/44"
+    },
+    {
+      "id": 47,
+      "title": "Document how tax is computed",
+      "state": "open",
+      "labels": ["docs", "pricing"],
+      "body": "Explain taxable_amount and TAX_RATE in app/pricing.py, and why the discount comes before tax. Note it in the README.",
+      "url": "https://example.com/issues/47"
+    },
+    {
+      "id": 49,
+      "title": "Seed script writes to the current directory",
+      "state": "open",
+      "labels": ["chore"],
+      "body": "scripts/seed.py writes catalog.json next to the caller, not next to the repo. Take the output path as an argument.",
+      "url": "https://example.com/issues/49"
+    }
+  ]
+}
